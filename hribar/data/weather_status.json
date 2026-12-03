@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-02T22:45:13.526986Z",
+ "run_at": "2026-12-03T04:09:52.514444Z",
  "fetch": "success",
- "log_tail": "grid 0.2\u00b0 -> 49x24 = 1176 points, 12 batches\n  batch 1 ok\n  batch 2 ok\n  batch 3 ok\n  batch 4 ok\n  batch 5 ok\n  batch 6 ok\n  batch 7 ok\n  batch 8 ok\n  batch 9 ok\n  batch 10 ok\n  batch 1000: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))\n  batch 11 ok\n  batch 12 ok\nwrote data/weather.json: t0=2026-11-02, 49x24x41\n"
+ "log_tail": "grid 0.2\u00b0 -> 49x24 = 1176 points, 12 batches\n  batch 1 ok\n  batch 2 ok\n  batch 3 ok\n  batch 4 ok\n  batch 5 ok\n  batch 6 ok\n  batch 7 ok\n  batch 8 ok\n  batch 9 ok\n  batch 10 ok\n  batch 11 ok\n  batch 12 ok\nwrote data/weather.json: t0=2026-11-03, 49x24x41\n"
 }
