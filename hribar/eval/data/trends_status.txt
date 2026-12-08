@@ -1,6 +1,0 @@
-ok hribi 262 weeks
-ok ciuperci 262 weeks
-ok gălbiori 262 weeks
-retry ghebe HTTPSConnectionPool(host='trends.google.com', port=443): Max retries exceeded wi
-ok ghebe 262 weeks
-ok bureți 262 weeks
